@@ -1,25 +1,26 @@
-# PoniKu By Noe @Tatssuya0 GitHub
+# PoniKu
 
-Poni interaktif di bagian atas layar Windows: jam, kontrol Spotify, dan lirik.
+Awalnya cuma pengen laptop Windows punya poni kayak di Mac. Eh, keterusan.
 
-## Fitur
-- Jam dan tanggal
-- Foto album, judul, tombol kontrol, dan posisi lagu yang bisa ditarik
-- Lirik berwaktu dari [LRCLIB](https://lrclib.net) (bisa dimatikan lewat klik kanan)
-- Mengikuti layar tempat kursor berada
+Sekarang dia bisa:
+- nampilin jam
+- nampilin lagu Spotify yang lagi diputar, lengkap sama foto albumnya
+- play, pause, skip, dan geser menit lagu
+- nampilin lirik (kalau lagunya ada)
+- ikut pindah ke layar tempat kursor kamu berada
 
-## Kebutuhan
-- Windows 10 (2004 ke atas) atau Windows 11
-- Spotify desktop
-- .NET 10 SDK (hanya untuk membangun dari kode)
+## Cara pakai
+Install `PoniKu-Setup.exe` dari halaman Releases, buka Spotify, putar lagu. Udah.
 
-## Menjalankan
-Klik dua kali `jalankan.bat`.
+Arahin kursor ke poni buat lihat tampilan penuhnya. Klik kanan buat matiin lirik atau keluar.
 
-## Membuat installer
-Pasang [Inno Setup](https://jrsoftware.org/isdl.php), lalu jalankan `buat_installer.bat`.
+## Mau ngoprek kodenya?
+Butuh .NET 10 SDK, terus jalankan `jalankan.bat`.
+Buat bikin installer, pasang Inno Setup lalu jalankan `buat_installer.bat`.
 
-## Privasi
-Saat lirik aktif, judul lagu dan nama penyanyi dikirim ke LRCLIB.
-
-PoniKu tidak berafiliasi dengan Spotify.
+## Catatan
+- Butuh Windows 10 (versi 2004 ke atas) atau Windows 11, dan Spotify desktop
+- Lirik diambil dari [LRCLIB](https://lrclib.net), jadi judul lagu dan nama penyanyi dikirim ke sana
+- Installernya belum ditandatangani, jadi Windows mungkin kasih peringatan
+- Dibuat sambil vibe coding bareng AI
+- Nggak ada hubungannya sama Spotify atau Apple
