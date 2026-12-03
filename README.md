@@ -22,5 +22,5 @@ Buat bikin installer, pasang Inno Setup lalu jalankan `buat_installer.bat`.
 - Butuh Windows 10 (versi 2004 ke atas) atau Windows 11, dan Spotify desktop
 - Lirik diambil dari [LRCLIB](https://lrclib.net), jadi judul lagu dan nama penyanyi dikirim ke sana
 - Installernya belum ditandatangani, jadi Windows mungkin kasih peringatan
-- Dibuat sambil vibe coding bareng AI
+- Dibuat sambil ngopi dan vibe code
 - Nggak ada hubungannya sama Spotify atau Apple
